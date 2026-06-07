@@ -1,0 +1,1415 @@
+
+============================================================
+  SESSION START: 2026-06-03 00:53:34
+============================================================
+[00:53:34.307] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[00:53:34.307] [AssetMgr      ] Caricamento asset...
+[00:53:34.315] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[00:53:34.316] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[00:53:34.415] [AudioMgr      ] SFX caricati: 27, mancanti: 0
+[00:53:34.419] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 1-1 ---
+[00:53:51.224] [Game          ] begin_level world=1-1 lives=3
+[00:53:51.229] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-1
+[00:53:51.229] [AudioMgr      ] play_music: theme_overworld (era: None)
+[00:53:56.177] [Mario         ] state=big dir=R anim='big_walk_r' on_ground=True vel=(0.4,0.0)
+[00:54:01.132] [Mario         ] state=big dir=L anim='big_stand_l' on_ground=True vel=(0.0,0.0)
+[00:54:06.089] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(2.0,3.5)
+[00:54:11.053] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(-0.2,-8.0)
+[00:54:16.016] [Mario         ] state=big dir=L anim='big_jump_l' on_ground=False vel=(-2.0,1.4)
+[00:54:20.986] [Mario         ] state=big dir=R anim='big_run_r' on_ground=True vel=(3.5,0.0)
+[00:54:25.933] [Mario         ] state=big dir=R anim='big_stand_r' on_ground=True vel=(0.0,0.0)
+[00:54:27.348] [LevelMgr      ] flagpole completed world=1-1
+[00:54:27.348] [Game          ] level_complete world=1-1 score=8100
+[00:54:27.348] [AudioMgr      ] play_music: theme_win (era: None)
+
+--- BEGIN LEVEL 1-2 ---
+[00:55:11.932] [Game          ] begin_level world=1-2 lives=4
+[00:55:11.933] [Game          ] mario_reset pos=(32,176) state=big lives=4 world=1-2
+[00:55:11.938] [AudioMgr      ] play_music: theme_underground (era: None)
+[00:55:15.451] [Mario         ] state=small dir=R anim='small_stand_r' on_ground=True vel=(0.0,0.0)
+[00:55:20.407] [Mario         ] state=small dir=L anim='small_jump_l' on_ground=False vel=(0.8,7.4)
+[00:55:25.372] [Mario         ] state=small dir=R anim='small_run_r' on_ground=True vel=(3.5,0.0)
+[00:55:30.331] [Mario         ] state=small dir=R anim='small_run_r' on_ground=True vel=(3.5,0.0)
+[00:55:33.843] [Game          ] level_complete world=1-2 score=8800
+[00:55:33.843] [AudioMgr      ] play_music: theme_win (era: None)
+
+--- BEGIN LEVEL 1-3 ---
+[00:55:43.458] [Game          ] begin_level world=1-3 lives=4
+[00:55:43.458] [Game          ] mario_reset pos=(32,176) state=small lives=4 world=1-3
+[00:55:43.458] [AudioMgr      ] play_music: theme_overworld (era: None)
+[00:55:44.897] [Mario         ] state=small dir=R anim='small_stand_r' on_ground=True vel=(0.0,0.0)
+[00:55:49.843] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(3.5,-8.2)
+[00:55:54.819] [Mario         ] state=small dir=R anim='small_stand_r' on_ground=True vel=(0.0,0.0)
+[00:55:55.706] [Game          ] level_complete world=1-3 score=8900
+[00:55:55.706] [AudioMgr      ] play_music: theme_win (era: None)
+
+--- BEGIN LEVEL 1-4 ---
+[00:57:21.820] [Game          ] begin_level world=1-4 lives=4
+[00:57:21.820] [Game          ] mario_reset pos=(32,176) state=small lives=4 world=1-4
+[00:57:21.821] [AudioMgr      ] play_music: theme_castle (era: None)
+[00:57:25.908] [Mario         ] state=small dir=L anim='small_jump_l' on_ground=False vel=(-1.4,2.0)
+[00:57:30.886] [Mario         ] state=small dir=L anim='small_stand_l' on_ground=True vel=(0.0,0.0)
+[00:57:35.850] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(0.0,10.0)
+[00:57:40.826] [Mario         ] state=fire dir=R anim='fire_stand_r' on_ground=True vel=(0.0,0.0)
+[00:57:45.791] [Mario         ] state=fire dir=R anim='fire_jump_r' on_ground=False vel=(0.1,3.4)
+[00:57:50.752] [Mario         ] state=fire dir=R anim='fire_stand_r' on_ground=True vel=(0.2,0.0)
+[00:57:55.719] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(3.5,-8.0)
+[00:58:00.652] [Mario         ] state=small dir=L anim='small_stand_l' on_ground=True vel=(-0.1,0.0)
+[00:58:05.584] [Mario         ] state=small dir=L anim='small_run_l' on_ground=True vel=(-3.5,0.0)
+[00:58:10.542] [Mario         ] state=small dir=R anim='small_run_r' on_ground=True vel=(3.5,0.0)
+[00:58:15.507] [Mario         ] state=small dir=R anim='small_run_r' on_ground=True vel=(3.5,0.0)
+[00:58:19.257] [AudioMgr      ] play_music: theme_title (era: None)
+
+[SESSION END: 00:58:25]
+
+============================================================
+  SESSION START: 2026-06-03 12:29:03
+============================================================
+[12:29:03.511] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[12:29:03.513] [AssetMgr      ] Caricamento asset...
+[12:29:03.543] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[12:29:03.543] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[12:29:03.757] [AudioMgr      ] SFX caricati: 27, mancanti: 0
+[12:29:03.774] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 1-1 ---
+[12:29:18.849] [Game          ] begin_level world=1-1 lives=3
+[12:29:18.862] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-1
+[12:29:18.862] [AudioMgr      ] play_music: theme_overworld (era: None)
+[12:29:23.812] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(3.5,4.9)
+[12:33:07.365] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(0.1,5.4)
+
+[SESSION END: 12:37:11]
+
+============================================================
+  SESSION START: 2026-06-03 12:49:29
+============================================================
+[12:49:29.424] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[12:49:29.424] [AssetMgr      ] Caricamento asset...
+[12:49:29.435] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[12:49:29.435] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[12:49:29.635] [AudioMgr      ] SFX caricati: 27, mancanti: 0
+[12:49:29.644] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 1-1 ---
+[12:49:44.291] [Game          ] begin_level world=1-1 lives=3
+[12:49:44.292] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-1
+[12:49:44.292] [AudioMgr      ] play_music: theme_overworld (era: None)
+[12:49:49.279] [Mario         ] state=small dir=L anim='small_walk_l' on_ground=True vel=(-2.0,0.0)
+[12:49:54.271] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(3.5,-4.1)
+[12:49:59.260] [Mario         ] state=small dir=R anim='small_run_r' on_ground=True vel=(3.5,0.0)
+[12:50:04.277] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(2.0,-5.9)
+[12:50:09.286] [Mario         ] state=small dir=R anim='small_skid_r' on_ground=True vel=(-0.1,0.0)
+
+--- BEGIN LEVEL 1-1 ---
+[12:50:14.890] [Game          ] begin_level world=1-1 lives=2
+[12:50:14.890] [Game          ] mario_reset pos=(32,176) state=small lives=2 world=1-1
+[12:50:14.890] [AudioMgr      ] play_music: theme_overworld (era: None)
+[12:50:45.965] [Mario         ] state=big dir=L anim='big_jump_l' on_ground=False vel=(-0.4,3.4)
+[12:51:01.573] [Mario         ] state=big dir=R anim='big_stand_r' on_ground=True vel=(0.0,0.0)
+[12:51:06.599] [Mario         ] state=big dir=L anim='big_stand_l' on_ground=True vel=(0.0,0.0)
+[12:51:11.613] [Mario         ] state=big dir=L anim='big_walk_l' on_ground=True vel=(-2.0,0.0)
+[12:51:16.630] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(1.9,-7.8)
+[12:51:21.626] [Mario         ] state=big dir=L anim='big_jump_l' on_ground=False vel=(1.1,-4.8)
+[12:51:26.612] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(3.0,-1.1)
+[12:52:06.003] [Mario         ] state=small dir=R anim='small_run_r' on_ground=True vel=(3.0,0.0)
+[12:52:10.969] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(0.0,-8.8)
+[12:55:50.312] [Mario         ] state=small dir=L anim='small_jump_l' on_ground=False vel=(0.0,9.4)
+[12:55:51.232] [LevelMgr      ] flagpole completed world=1-1
+[12:55:51.232] [Game          ] level_complete world=1-1 score=3100
+[12:55:51.232] [AudioMgr      ] play_music: theme_win (era: None)
+[12:55:58.431] [AudioMgr      ] play_music: theme_title (era: None)
+
+[SESSION END: 12:55:59]
+
+============================================================
+  SESSION START: 2026-06-03 12:58:10
+============================================================
+[12:58:10.255] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[12:58:10.255] [AssetMgr      ] Caricamento asset...
+[12:58:10.262] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[12:58:10.262] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[12:58:10.364] [AudioMgr      ] SFX caricati: 27, mancanti: 0
+[12:58:10.368] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 1-1 ---
+[12:58:25.941] [Game          ] begin_level world=1-1 lives=3
+[12:58:25.942] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-1
+[12:58:25.942] [AudioMgr      ] play_music: theme_overworld (era: None)
+[12:58:30.944] [Mario         ] state=big dir=L anim='big_jump_l' on_ground=False vel=(0.0,-7.6)
+[12:59:16.630] [Mario         ] state=big dir=L anim='big_jump_l' on_ground=False vel=(-0.4,4.7)
+
+--- BEGIN LEVEL 1-1 ---
+[12:59:25.824] [Game          ] begin_level world=1-1 lives=2
+[12:59:25.825] [Game          ] mario_reset pos=(32,176) state=small lives=2 world=1-1
+[12:59:25.825] [AudioMgr      ] play_music: theme_overworld (era: None)
+[12:59:26.174] [Mario         ] state=small dir=R anim='small_stand_r' on_ground=True vel=(0.0,0.0)
+[12:59:31.204] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(3.5,-1.1)
+[12:59:36.224] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(3.5,8.4)
+
+--- BEGIN LEVEL 1-1 ---
+[12:59:42.194] [Game          ] begin_level world=1-1 lives=1
+[12:59:42.195] [Game          ] mario_reset pos=(32,176) state=small lives=1 world=1-1
+[12:59:42.195] [AudioMgr      ] play_music: theme_overworld (era: None)
+[12:59:45.766] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(0.0,9.4)
+[12:59:50.767] [Mario         ] state=big dir=R anim='big_run_r' on_ground=True vel=(3.5,0.0)
+[13:00:13.686] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(2.0,-6.8)
+[13:00:19.083] [AudioMgr      ] play_music: theme_gameover (era: None)
+[13:00:20.784] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 1-1 ---
+[13:00:25.333] [Game          ] begin_level world=1-1 lives=3
+[13:00:25.333] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-1
+[13:00:25.333] [AudioMgr      ] play_music: theme_overworld (era: None)
+[13:00:30.330] [Mario         ] state=big dir=L anim='big_jump_l' on_ground=False vel=(-1.9,1.0)
+[13:00:35.316] [Mario         ] state=small dir=R anim='small_run_r' on_ground=True vel=(3.5,0.0)
+[13:00:40.302] [Mario         ] state=small dir=R anim='small_walk_r' on_ground=True vel=(1.1,0.0)
+[13:00:45.278] [Mario         ] state=small dir=R anim='small_run_r' on_ground=True vel=(3.5,0.0)
+[13:00:50.269] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(3.5,-7.4)
+[13:00:55.282] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(0.0,6.9)
+[13:00:57.123] [LevelMgr      ] flagpole completed world=1-1
+[13:00:57.123] [Game          ] level_complete world=1-1 score=6900
+[13:00:57.123] [AudioMgr      ] play_music: theme_win (era: None)
+
+--- BEGIN LEVEL 1-2 ---
+[13:01:04.386] [Game          ] begin_level world=1-2 lives=4
+[13:01:04.387] [Game          ] mario_reset pos=(32,176) state=small lives=4 world=1-2
+[13:01:04.392] [AudioMgr      ] play_music: theme_underground (era: None)
+
+--- BEGIN LEVEL 1-2 ---
+[13:01:10.235] [Game          ] begin_level world=1-2 lives=3
+[13:01:10.236] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-2
+[13:01:10.236] [AudioMgr      ] play_music: theme_underground (era: None)
+[13:01:12.126] [Mario         ] state=small dir=R anim='small_stand_r' on_ground=True vel=(0.0,0.0)
+[13:01:17.124] [Mario         ] state=small dir=L anim='small_jump_l' on_ground=False vel=(-0.9,2.4)
+[13:01:22.106] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(0.8,-3.1)
+[13:01:27.083] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(3.5,-2.1)
+[13:01:32.057] [Mario         ] state=small dir=R anim='small_run_r' on_ground=True vel=(3.5,0.0)
+[13:01:37.039] [Mario         ] state=small dir=R anim='small_stand_r' on_ground=True vel=(0.0,0.0)
+[13:01:37.744] [Game          ] level_complete world=1-2 score=900
+[13:01:37.744] [AudioMgr      ] play_music: theme_win (era: None)
+
+--- BEGIN LEVEL 1-3 ---
+[13:02:04.981] [Game          ] begin_level world=1-3 lives=3
+[13:02:04.981] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-3
+[13:02:04.981] [AudioMgr      ] play_music: theme_overworld (era: None)
+[13:02:09.257] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(1.3,5.9)
+[13:05:58.331] [Mario         ] state=big dir=R anim='big_skid_r' on_ground=True vel=(-0.4,0.0)
+[13:06:03.306] [Mario         ] state=small dir=L anim='small_jump_l' on_ground=False vel=(-2.0,4.3)
+
+[SESSION END: 13:06:05]
+
+============================================================
+  SESSION START: 2026-06-03 13:20:42
+============================================================
+[13:20:42.052] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[13:20:42.053] [AssetMgr      ] Caricamento asset...
+[13:20:42.061] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[13:20:42.062] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[13:20:42.162] [AudioMgr      ] SFX caricati: 27, mancanti: 0
+[13:20:42.166] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 1-1 ---
+[13:20:47.059] [Game          ] begin_level world=1-1 lives=3
+[13:20:47.060] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-1
+[13:20:47.060] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[13:20:47.060] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[13:20:47.060] [AudioMgr      ] play_music: theme_overworld (era: None)
+[13:20:51.771] [Game          ] pausa attivata (stato precedente: playing)
+[13:20:51.771] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[13:21:29.012] [Game          ] pausa rimossa, ripresa gioco
+[13:21:29.012] [AudioMgr      ] unpause_sfx: canali SFX ripresi
+[13:21:29.292] [Mario         ] state=big dir=R anim='big_run_r' on_ground=True vel=(3.5,0.0)
+[13:21:31.597] [Game          ] pausa attivata (stato precedente: playing)
+[13:21:31.597] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[13:25:25.438] [Game          ] pausa rimossa, ripresa gioco
+[13:25:25.438] [AudioMgr      ] unpause_sfx: canali SFX ripresi
+[13:25:28.107] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(3.5,-5.6)
+[13:25:33.044] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(3.5,-8.4)
+[13:25:37.984] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(3.5,-4.8)
+[13:25:42.364] [KoopaTroopa   ] shell rimbalzo #1 parete=DX vel=-6.0
+[13:25:42.957] [Mario         ] state=small dir=L anim='small_walk_l' on_ground=True vel=(-2.0,0.0)
+[13:25:43.763] [Game          ] pausa attivata (stato precedente: playing)
+[13:25:43.763] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[13:26:01.039] [Game          ] pausa rimossa, ripresa gioco
+[13:26:01.039] [AudioMgr      ] unpause_sfx: canali SFX ripresi
+
+--- BEGIN LEVEL 1-1 ---
+[13:26:06.708] [Game          ] begin_level world=1-1 lives=2
+[13:26:06.708] [Game          ] mario_reset pos=(32,176) state=small lives=2 world=1-1
+[13:26:06.709] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[13:26:06.709] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[13:26:06.709] [AudioMgr      ] play_music: theme_overworld (era: None)
+[13:26:09.688] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(0.8,8.4)
+[13:26:14.627] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(3.5,0.4)
+[13:26:19.579] [Mario         ] state=small dir=L anim='small_jump_l' on_ground=False vel=(-0.5,8.4)
+[13:26:24.526] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(3.5,4.0)
+[13:26:28.316] [LevelMgr      ] flagpole tocco mario pts=5000 give_1up=True
+[13:26:28.316] [Game          ] flag_triggered → stop BGM (theme_overworld)
+[13:26:29.463] [Mario         ] state=small dir=L anim='small_stand_l' on_ground=True vel=(0.0,0.0)
+[13:26:30.090] [LevelMgr      ] flagpole completed world=1-1
+[13:26:30.090] [LevelMgr      ] flagpole.completed → level completed
+[13:26:30.090] [Game          ] level_complete world=1-1 score=6400 current_music=None
+[13:26:30.090] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[13:26:30.090] [AudioMgr      ] play_music: theme_win (era: None)
+
+--- BEGIN LEVEL 1-2 ---
+[13:26:41.122] [Game          ] begin_level world=1-2 lives=3
+[13:26:41.123] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-2
+[13:26:41.123] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[13:26:41.123] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[13:26:41.123] [AudioMgr      ] play_music: theme_underground (era: None)
+[13:26:43.633] [Game          ] pausa attivata (stato precedente: playing)
+[13:26:43.633] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[13:27:09.982] [Game          ] pausa rimossa, ripresa gioco
+[13:27:09.982] [AudioMgr      ] unpause_sfx: canali SFX ripresi
+
+--- BEGIN LEVEL 1-2 ---
+[13:27:13.304] [Game          ] begin_level world=1-2 lives=2
+[13:27:13.305] [Game          ] mario_reset pos=(32,176) state=small lives=2 world=1-2
+[13:27:13.305] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[13:27:13.305] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[13:27:13.305] [AudioMgr      ] play_music: theme_underground (era: None)
+[13:27:16.380] [Mario         ] state=small dir=L anim='small_stand_l' on_ground=True vel=(0.0,0.0)
+[13:27:21.327] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(1.8,8.0)
+[13:27:26.274] [Mario         ] state=small dir=R anim='small_run_r' on_ground=True vel=(3.5,0.0)
+[13:27:31.231] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(2.0,-8.4)
+[13:27:36.190] [Mario         ] state=small dir=R anim='small_run_r' on_ground=True vel=(3.5,0.0)
+[13:27:36.933] [LevelMgr      ] flagpole tocco mario pts=100 give_1up=False
+[13:27:36.933] [Game          ] flag_triggered → stop BGM (theme_underground)
+[13:27:38.708] [LevelMgr      ] flagpole.completed → level completed
+[13:27:38.708] [Game          ] level_complete world=1-2 score=1300 current_music=None
+[13:27:38.708] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[13:27:38.709] [AudioMgr      ] play_music: theme_win (era: None)
+
+--- BEGIN LEVEL 1-3 ---
+[13:27:47.120] [Game          ] begin_level world=1-3 lives=2
+[13:27:47.120] [Game          ] mario_reset pos=(32,176) state=small lives=2 world=1-3
+[13:27:47.120] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[13:27:47.120] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[13:27:47.120] [AudioMgr      ] play_music: theme_overworld (era: None)
+[13:27:49.532] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(2.0,0.0)
+
+--- BEGIN LEVEL 1-3 ---
+[13:27:58.672] [Game          ] begin_level world=1-3 lives=1
+[13:27:58.672] [Game          ] mario_reset pos=(32,176) state=small lives=1 world=1-3
+[13:27:58.672] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[13:27:58.672] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[13:27:58.672] [AudioMgr      ] play_music: theme_overworld (era: None)
+[13:27:58.966] [Mario         ] state=small dir=R anim='small_run_r' on_ground=True vel=(3.5,0.0)
+[13:28:03.918] [Mario         ] state=small dir=L anim='small_jump_l' on_ground=False vel=(1.0,5.9)
+[13:28:06.776] [LevelMgr      ] flagpole tocco mario pts=800 give_1up=False
+[13:28:06.776] [Game          ] flag_triggered → stop BGM (theme_overworld)
+[13:28:08.850] [Mario         ] state=small dir=L anim='small_jump_l' on_ground=False vel=(0.0,-7.0)
+[13:28:08.998] [LevelMgr      ] flagpole.completed → level completed
+[13:28:08.998] [Game          ] level_complete world=1-3 score=800 current_music=None
+[13:28:08.998] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[13:28:08.998] [AudioMgr      ] play_music: theme_win (era: None)
+
+--- BEGIN LEVEL 1-4 ---
+[13:28:19.105] [Game          ] begin_level world=1-4 lives=1
+[13:28:19.105] [Game          ] mario_reset pos=(32,176) state=small lives=1 world=1-4
+[13:28:19.105] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[13:28:19.105] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[13:28:19.106] [AudioMgr      ] play_music: theme_castle (era: None)
+[13:28:23.927] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(0.1,0.2)
+[13:28:28.904] [Mario         ] state=fire dir=R anim='fire_stand_r' on_ground=True vel=(0.0,0.0)
+[13:28:33.845] [Mario         ] state=fire dir=R anim='fire_jump_r' on_ground=False vel=(3.5,-8.2)
+[13:28:38.801] [Mario         ] state=fire dir=R anim='fire_run_r' on_ground=True vel=(3.5,0.0)
+[13:28:43.777] [Mario         ] state=fire dir=R anim='fire_stand_r' on_ground=True vel=(0.0,0.0)
+[13:28:48.723] [Mario         ] state=fire dir=R anim='fire_stand_r' on_ground=True vel=(0.0,0.0)
+[13:28:51.992] [Game          ] pausa attivata (stato precedente: playing)
+[13:28:51.992] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+
+[SESSION END: 13:32:06]
+
+============================================================
+  SESSION START: 2026-06-03 18:43:00
+============================================================
+[18:43:00.972] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[18:43:00.973] [AssetMgr      ] Caricamento asset...
+[18:43:01.000] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[18:43:01.000] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[18:43:01.212] [AudioMgr      ] SFX caricati: 27, mancanti: 0
+[18:43:01.222] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 1-1 ---
+[18:43:07.861] [Game          ] begin_level world=1-1 lives=3
+[18:43:07.861] [AssetMgr      ] FALLBACK ROSA: misc/flagpole non trovato
+[18:43:07.868] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-1
+[18:43:07.868] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[18:43:07.868] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[18:43:07.868] [AudioMgr      ] play_music: theme_overworld (era: None)
+[18:43:12.818] [Mario         ] state=big dir=R anim='big_run_r' on_ground=True vel=(3.5,0.0)
+[18:43:17.782] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(3.5,-0.6)
+
+--- BEGIN LEVEL 1-1 ---
+[18:43:22.847] [Game          ] begin_level world=1-1 lives=2
+[18:43:22.848] [Game          ] mario_reset pos=(32,176) state=small lives=2 world=1-1
+[18:43:22.848] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[18:43:22.848] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[18:43:22.848] [AudioMgr      ] play_music: theme_overworld (era: None)
+[18:43:27.270] [Mario         ] state=big dir=R anim='big_run_r' on_ground=True vel=(3.5,0.0)
+[18:43:32.198] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(3.5,-6.1)
+[18:43:37.173] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(2.0,-4.6)
+[18:43:42.148] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(3.5,-7.4)
+[18:43:47.104] [Mario         ] state=big dir=R anim='big_run_r' on_ground=True vel=(3.5,0.0)
+[18:43:52.076] [Mario         ] state=big dir=L anim='big_walk_l' on_ground=True vel=(-2.0,0.0)
+[18:43:57.046] [Mario         ] state=big dir=R anim='big_run_r' on_ground=True vel=(3.0,0.0)
+[18:44:00.086] [LevelMgr      ] flagpole tocco mario pts=5000 give_1up=True
+[18:44:00.086] [Game          ] flag_triggered → stop BGM (theme_overworld)
+[18:44:01.869] [LevelMgr      ] flagpole completed world=1-1
+[18:44:01.869] [LevelMgr      ] flagpole.completed → level completed
+[18:44:01.869] [Game          ] level_complete world=1-1 score=7400 current_music=None
+[18:44:01.869] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[18:44:01.869] [AudioMgr      ] play_music: theme_win (era: None)
+
+--- BEGIN LEVEL 1-2 ---
+[18:44:10.877] [Game          ] begin_level world=1-2 lives=3
+[18:44:10.878] [Game          ] mario_reset pos=(32,176) state=big lives=3 world=1-2
+[18:44:10.878] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[18:44:10.878] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[18:44:10.882] [AudioMgr      ] play_music: theme_underground (era: None)
+[18:44:11.025] [Mario         ] state=big dir=R anim='big_stand_r' on_ground=True vel=(0.0,0.0)
+[18:44:15.995] [Mario         ] state=big dir=L anim='big_walk_l' on_ground=True vel=(-1.5,0.0)
+[18:44:20.954] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(0.2,4.9)
+[18:44:25.903] [Mario         ] state=big dir=R anim='big_walk_r' on_ground=True vel=(1.7,0.0)
+[18:44:30.868] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(0.0,3.0)
+[18:44:34.547] [Game          ] pausa attivata (stato precedente: playing)
+[18:44:34.547] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[18:44:34.547] [AudioMgr      ] pause_music_with_preview: pos=23665ms preview=180f
+[18:44:37.514] [AudioMgr      ] update_pause_preview: preview terminato, musica in pausa
+[18:45:30.713] [Game          ] pausa rimossa, ripresa gioco
+[18:45:30.713] [AudioMgr      ] unpause_sfx: canali SFX ripresi
+[18:45:30.714] [AudioMgr      ] resume_music_from_pause: ricaricato da 23.66s
+[18:45:32.020] [Mario         ] state=big dir=R anim='big_walk_r' on_ground=True vel=(2.0,0.0)
+[18:45:36.994] [Mario         ] state=big dir=R anim='big_run_r' on_ground=True vel=(3.5,0.0)
+[18:45:41.991] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(2.0,-7.8)
+[18:45:42.125] [LevelMgr      ] flagpole tocco mario pts=5000 give_1up=False
+[18:45:42.126] [Game          ] flag_triggered → stop BGM (theme_underground)
+[18:45:43.908] [LevelMgr      ] flagpole.completed → level completed
+[18:45:43.909] [Game          ] level_complete world=1-2 score=13800 current_music=None
+[18:45:43.909] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[18:45:43.909] [AudioMgr      ] play_music: theme_win (era: None)
+
+--- BEGIN LEVEL 1-3 ---
+[18:45:54.346] [Game          ] begin_level world=1-3 lives=3
+[18:45:54.346] [Game          ] mario_reset pos=(32,176) state=big lives=3 world=1-3
+[18:45:54.346] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[18:45:54.346] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[18:45:54.347] [AudioMgr      ] play_music: theme_overworld (era: None)
+[18:45:57.375] [Mario         ] state=big dir=L anim='big_jump_l' on_ground=False vel=(0.0,4.2)
+[18:45:58.003] [Game          ] pausa attivata (stato precedente: playing)
+[18:45:58.003] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[18:45:58.003] [AudioMgr      ] pause_music_with_preview: pos=3664ms preview=180f
+[18:46:00.969] [AudioMgr      ] update_pause_preview: preview terminato, musica in pausa
+[18:46:18.689] [Game          ] pausa rimossa, ripresa gioco
+[18:46:18.689] [AudioMgr      ] unpause_sfx: canali SFX ripresi
+[18:46:18.690] [AudioMgr      ] resume_music_from_pause: ricaricato da 3.66s
+[18:46:23.020] [Mario         ] state=fire dir=R anim='fire_jump_r' on_ground=False vel=(0.3,-2.1)
+[18:46:27.972] [Mario         ] state=fire dir=R anim='fire_stand_r' on_ground=True vel=(0.0,0.0)
+[18:46:29.207] [Game          ] pausa attivata (stato precedente: playing)
+[18:46:29.207] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[18:46:29.207] [AudioMgr      ] pause_music_with_preview: pos=10521ms preview=180f
+[18:46:30.303] [Game          ] pausa rimossa, ripresa gioco
+[18:46:30.303] [AudioMgr      ] unpause_sfx: canali SFX ripresi
+[18:46:30.303] [AudioMgr      ] resume_music_from_pause: ripresa durante preview
+[18:46:30.515] [Game          ] pausa attivata (stato precedente: playing)
+[18:46:30.515] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[18:46:30.515] [AudioMgr      ] pause_music_with_preview: pos=11830ms preview=180f
+[18:46:33.470] [AudioMgr      ] update_pause_preview: preview terminato, musica in pausa
+[18:47:41.569] [Game          ] pausa rimossa, ripresa gioco
+[18:47:41.569] [AudioMgr      ] unpause_sfx: canali SFX ripresi
+[18:47:41.570] [AudioMgr      ] resume_music_from_pause: ricaricato da 11.83s
+[18:47:45.074] [Mario         ] state=fire dir=R anim='fire_jump_r' on_ground=False vel=(3.5,2.0)
+[18:47:45.848] [Game          ] pausa attivata (stato precedente: playing)
+[18:47:45.848] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[18:47:45.848] [AudioMgr      ] pause_music_with_preview: pos=4289ms preview=180f
+[18:47:46.092] [Game          ] pausa rimossa, ripresa gioco
+[18:47:46.092] [AudioMgr      ] unpause_sfx: canali SFX ripresi
+[18:47:46.092] [AudioMgr      ] resume_music_from_pause: ripresa durante preview
+[18:47:50.246] [Mario         ] state=fire dir=R anim='fire_run_r' on_ground=True vel=(3.5,0.0)
+[18:47:51.341] [LevelMgr      ] flagpole tocco mario pts=100 give_1up=False
+[18:47:51.341] [Game          ] flag_triggered → stop BGM (theme_overworld)
+[18:47:53.550] [LevelMgr      ] flagpole.completed → level completed
+[18:47:53.550] [Game          ] level_complete world=1-3 score=15200 current_music=None
+[18:47:53.550] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[18:47:53.550] [AudioMgr      ] play_music: theme_win (era: None)
+
+--- BEGIN LEVEL 1-4 ---
+[18:48:17.853] [Game          ] begin_level world=1-4 lives=3
+[18:48:17.853] [Game          ] mario_reset pos=(32,176) state=fire lives=3 world=1-4
+[18:48:17.853] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[18:48:17.853] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[18:48:17.853] [AudioMgr      ] play_music: theme_castle (era: None)
+[18:48:19.474] [Mario         ] state=big dir=L anim='big_jump_l' on_ground=False vel=(-2.0,1.5)
+[18:48:24.426] [Mario         ] state=fire dir=R anim='fire_run_r' on_ground=True vel=(2.5,0.0)
+[18:48:29.388] [Mario         ] state=fire dir=R anim='fire_stand_r' on_ground=True vel=(0.0,0.0)
+[18:48:34.308] [Mario         ] state=fire dir=R anim='fire_stand_r' on_ground=True vel=(0.0,0.0)
+[18:48:39.243] [Mario         ] state=fire dir=L anim='fire_walk_l' on_ground=True vel=(-2.0,0.0)
+[18:48:41.081] [Game          ] pausa attivata (stato precedente: playing)
+[18:48:41.081] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[18:48:41.081] [AudioMgr      ] pause_music_with_preview: pos=23216ms preview=180f
+[18:48:44.040] [AudioMgr      ] update_pause_preview: preview terminato, musica in pausa
+[18:49:59.917] [Game          ] pausa rimossa, ripresa gioco
+[18:49:59.917] [AudioMgr      ] unpause_sfx: canali SFX ripresi
+[18:49:59.918] [AudioMgr      ] resume_music_from_pause: ricaricato da 23.22s
+[18:50:03.044] [Mario         ] state=fire dir=R anim='fire_jump_r' on_ground=False vel=(3.5,-5.6)
+[18:50:07.013] [LevelMgr      ] axe touched → level complete (castle)
+[18:50:07.013] [Game          ] level_complete world=1-4 score=16600 current_music=theme_castle
+[18:50:07.013] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[18:50:07.018] [AudioMgr      ] play_music: theme_bowser_win (era: None)
+[18:50:12.931] [AudioMgr      ] play_music: theme_title (era: None)
+
+[SESSION END: 18:50:14]
+
+============================================================
+  SESSION START: 2026-06-03 19:15:52
+============================================================
+[19:15:52.394] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[19:15:52.394] [AssetMgr      ] Caricamento asset...
+[19:15:52.404] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[19:15:52.405] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[19:15:52.504] [AudioMgr      ] SFX caricati: 27, mancanti: 0
+[19:15:52.508] [SaveMgr       ] Nessun save trovato, uso default
+[19:15:52.508] [Game          ] save caricato: last=1-1 unlocked=1
+[19:15:52.508] [AudioMgr      ] play_music: theme_title (era: None)
+[19:16:01.145] [Screen        ] fullscreen ON -> 1024x768
+[19:16:01.145] [Screen        ] win=1024x768 scale=3.20 scaled=819x768 offset=(102,0)
+[19:16:01.274] [Screen        ] win=1024x768 scale=3.20 scaled=819x768 offset=(102,0)
+
+--- BEGIN LEVEL 1-1 ---
+[19:16:10.071] [Game          ] begin_level world=1-1 lives=3
+[19:16:10.071] [AssetMgr      ] FALLBACK ROSA: misc/flagpole non trovato
+[19:16:10.072] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-1
+[19:16:10.072] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[19:16:10.072] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[19:16:10.072] [AudioMgr      ] play_music: theme_overworld (era: None)
+
+============================================================
+  SESSION START: 2026-06-03 19:16:41
+============================================================
+[19:16:41.146] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[19:16:41.146] [AssetMgr      ] Caricamento asset...
+[19:16:41.157] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[19:16:41.157] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[19:16:41.256] [AudioMgr      ] SFX caricati: 27, mancanti: 0
+[19:16:41.259] [SaveMgr       ] Nessun save trovato, uso default
+[19:16:41.259] [Game          ] save caricato: last=1-1 unlocked=1
+[19:16:41.259] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 1-1 ---
+[19:16:45.523] [Game          ] begin_level world=1-1 lives=3
+[19:16:45.523] [AssetMgr      ] FALLBACK ROSA: misc/flagpole non trovato
+[19:16:45.524] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-1
+[19:16:45.524] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[19:16:45.524] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[19:16:45.524] [AudioMgr      ] play_music: theme_overworld (era: None)
+
+============================================================
+  SESSION START: 2026-06-03 20:58:35
+============================================================
+[20:58:35.700] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[20:58:35.700] [AssetMgr      ] Caricamento asset...
+[20:58:35.712] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[20:58:35.713] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[20:58:35.811] [AudioMgr      ] SFX caricati: 27, mancanti: 0
+[20:58:35.815] [SaveMgr       ] Nessun save trovato, uso default
+[20:58:35.815] [Game          ] save caricato: last=1-1 unlocked=1
+[20:58:35.815] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 1-1 ---
+[20:58:49.249] [Game          ] begin_level world=1-1 lives=3
+[20:58:49.249] [AssetMgr      ] FALLBACK ROSA: misc/flagpole non trovato
+[20:58:49.250] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-1
+[20:58:49.250] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[20:58:49.250] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[20:58:49.250] [AudioMgr      ] play_music: theme_overworld (era: None)
+[20:58:54.253] [Mario         ] state=big dir=R anim='small_run_r' on_ground=True vel=(3.5,0.0)
+[20:58:59.262] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(0.5,-1.8)
+
+============================================================
+  SESSION START: 2026-06-03 20:59:08
+============================================================
+[20:59:08.915] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[20:59:08.915] [AssetMgr      ] Caricamento asset...
+[20:59:08.926] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[20:59:08.926] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[20:59:09.027] [AudioMgr      ] SFX caricati: 27, mancanti: 0
+[20:59:09.031] [SaveMgr       ] Nessun save trovato, uso default
+[20:59:09.031] [Game          ] save caricato: last=1-1 unlocked=1
+[20:59:09.031] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 1-1 ---
+[20:59:14.297] [Game          ] begin_level world=1-1 lives=3
+[20:59:14.297] [AssetMgr      ] FALLBACK ROSA: misc/flagpole non trovato
+[20:59:14.298] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-1
+[20:59:14.298] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[20:59:14.298] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[20:59:14.298] [AudioMgr      ] play_music: theme_overworld (era: None)
+[20:59:19.230] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(0.5,1.5)
+[20:59:24.173] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(3.5,-4.5)
+[20:59:29.100] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(1.7,-8.4)
+[20:59:34.052] [Mario         ] state=small dir=R anim='small_run_r' on_ground=True vel=(3.5,0.0)
+[20:59:38.984] [Mario         ] state=small dir=R anim='small_run_r' on_ground=True vel=(3.5,0.0)
+[20:59:41.361] [LevelMgr      ] flagpole tocco mario pts=5000 give_1up=True
+[20:59:41.361] [Game          ] flag_triggered → stop BGM (theme_overworld) → avvia theme_win
+[20:59:41.361] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[20:59:41.361] [AudioMgr      ] play_music: theme_win (era: None)
+[20:59:43.144] [LevelMgr      ] flagpole completed world=1-1
+[20:59:43.144] [LevelMgr      ] flagpole.completed → level completed
+[20:59:43.144] [Game          ] WARN _on_level_complete richiamato ma musica già avviata (doppio)
+
+============================================================
+  SESSION START: 2026-06-03 23:53:15
+============================================================
+[23:53:15.477] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[23:53:15.478] [AssetMgr      ] Caricamento asset...
+[23:53:15.553] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[23:53:15.554] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[23:53:15.916] [AudioMgr      ] SFX caricati: 27, mancanti: 0
+[23:53:15.938] [SaveMgr       ] Nessun save trovato, uso default
+[23:53:15.938] [Game          ] save caricato: last=1-1 unlocked=1
+[23:53:15.938] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 1-1 ---
+[23:53:29.751] [Game          ] begin_level world=1-1 lives=3
+[23:53:29.751] [AssetMgr      ] FALLBACK ROSA: misc/flagpole non trovato
+[23:53:29.758] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-1
+[23:53:29.758] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[23:53:29.758] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[23:53:29.759] [AudioMgr      ] play_music: theme_overworld (era: None)
+[23:53:34.740] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(0.0,2.5)
+[23:53:38.888] [KoopaTroopa   ] shell rimbalzo #1 parete=DX vel=-6.0
+[23:53:39.717] [Mario         ] state=big dir=R anim='big_stand_r' on_ground=True vel=(0.0,0.0)
+[23:53:44.704] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(2.0,-4.3)
+[23:53:49.674] [Mario         ] state=small dir=R anim='small_run_r' on_ground=True vel=(3.5,0.0)
+[23:53:54.558] [LevelMgr      ] flagpole tocco mario pts=5000 give_1up=True
+[23:53:54.558] [Game          ] flag_triggered → stop BGM (theme_overworld) → avvia theme_win
+[23:53:54.558] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[23:53:54.558] [AudioMgr      ] play_music: theme_win (era: None)
+[23:53:54.658] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(1.4,7.9)
+[23:53:56.353] [LevelMgr      ] flagpole completed world=1-1
+[23:53:56.353] [LevelMgr      ] flagpole.completed → level completed
+[23:54:03.768] [Game          ] pausa attivata (stato precedente: playing)
+[23:54:03.768] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[23:54:04.893] [AudioMgr      ] play_music: theme_title (era: None)
+
+[SESSION END: 23:54:18]
+
+============================================================
+  SESSION START: 2026-06-04 00:00:06
+============================================================
+[00:00:06.423] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[00:00:06.424] [AssetMgr      ] Caricamento asset...
+[00:00:06.437] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[00:00:06.438] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[00:00:06.574] [AudioMgr      ] SFX caricati: 27, mancanti: 0
+[00:00:06.577] [SaveMgr       ] Nessun save trovato, uso default
+[00:00:06.577] [Game          ] save caricato: last=1-1 unlocked=1
+[00:00:06.578] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 1-1 ---
+[00:00:25.252] [Game          ] begin_level world=1-1 lives=3
+[00:00:25.252] [AssetMgr      ] FALLBACK ROSA: misc/flagpole non trovato
+[00:00:25.254] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-1
+[00:00:25.254] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[00:00:25.254] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[00:00:25.254] [AudioMgr      ] play_music: theme_overworld (era: None)
+[00:00:30.213] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(3.5,0.4)
+[00:00:35.169] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(3.5,2.9)
+[00:00:40.150] [Mario         ] state=big dir=R anim='big_stand_r' on_ground=True vel=(0.0,0.0)
+[00:00:45.119] [Mario         ] state=big dir=L anim='big_walk_l' on_ground=True vel=(-1.0,0.0)
+[00:00:45.612] [KoopaTroopa   ] shell rimbalzo #1 parete=SX vel=6.0
+[00:00:46.960] [KoopaTroopa   ] shell rimbalzo #2 parete=DX vel=-6.0
+[00:00:48.275] [Game          ] pausa attivata (stato precedente: playing)
+[00:00:48.275] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[00:03:53.583] [Game          ] pausa rimossa, ripresa gioco
+[00:03:53.583] [AudioMgr      ] unpause_sfx: canali SFX ripresi
+[00:03:55.425] [Mario         ] state=big dir=R anim='big_duck_r' on_ground=True vel=(0.0,0.0)
+[00:04:00.394] [Mario         ] state=big dir=L anim='big_walk_l' on_ground=True vel=(-1.0,0.0)
+[00:04:05.367] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(0.0,-5.6)
+[00:04:09.784] [LevelMgr      ] flagpole tocco mario pts=5000 give_1up=True
+[00:04:09.800] [Game          ] flag_triggered → Mario bloccato (no input, no morte)
+[00:04:09.800] [Game          ] flag_triggered → stop BGM (theme_overworld) → avvia theme_win
+[00:04:09.800] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[00:04:09.800] [AudioMgr      ] play_music: theme_win (era: None)
+[00:04:10.329] [Mario         ] state=big dir=R anim='big_stand_r' on_ground=True vel=(0.0,0.0)
+[00:04:11.572] [LevelMgr      ] flagpole completed world=1-1
+[00:04:11.572] [LevelMgr      ] flagpole.completed → level completed
+[00:04:11.572] [Game          ] WARN _on_level_complete richiamato ma musica già avviata (doppio)
+[00:19:51.941] [AudioMgr      ] play_music: theme_title (era: None)
+
+[SESSION END: 00:19:53]
+
+============================================================
+  SESSION START: 2026-06-04 00:49:00
+============================================================
+[00:49:00.874] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[00:49:00.874] [AssetMgr      ] Caricamento asset...
+[00:49:00.903] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[00:49:00.904] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[00:49:01.113] [AudioMgr      ] SFX caricati: 27, mancanti: 0
+[00:49:01.122] [SaveMgr       ] Nessun save trovato, uso default
+[00:49:01.122] [Game          ] save caricato: last=1-1 unlocked=1
+[00:49:01.122] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 1-1 ---
+[00:49:05.600] [Game          ] begin_level world=1-1 lives=3
+[00:49:05.600] [AssetMgr      ] FALLBACK ROSA: misc/flagpole non trovato
+[00:49:05.608] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-1
+[00:49:05.608] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[00:49:05.608] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[00:49:05.608] [AudioMgr      ] play_music: theme_overworld (era: None)
+[00:49:07.951] [Game          ] pausa attivata (stato precedente: playing)
+[00:49:07.951] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[00:49:08.566] [AudioMgr      ] play_music: theme_title (era: None)
+
+[SESSION END: 00:49:09]
+
+============================================================
+  SESSION START: 2026-06-04 01:15:42
+============================================================
+[01:15:42.307] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[01:15:42.308] [AssetMgr      ] Caricamento asset...
+[01:15:42.330] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[01:15:42.330] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[01:15:42.599] [AudioMgr      ] SFX caricati: 27, mancanti: 0
+[01:15:42.609] [SaveMgr       ] Nessun save trovato, uso default
+[01:15:42.609] [Game          ] save caricato: last=1-1 unlocked=1
+[01:15:42.610] [AudioMgr      ] play_music: theme_title (era: None)
+
+[SESSION END: 01:15:46]
+
+============================================================
+  SESSION START: 2026-06-04 01:15:50
+============================================================
+[01:15:50.046] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[01:15:50.047] [AssetMgr      ] Caricamento asset...
+[01:15:50.059] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[01:15:50.059] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[01:15:50.216] [AudioMgr      ] SFX caricati: 27, mancanti: 0
+[01:15:50.221] [SaveMgr       ] Nessun save trovato, uso default
+[01:15:50.221] [Game          ] save caricato: last=1-1 unlocked=1
+[01:15:50.221] [AudioMgr      ] play_music: theme_title (era: None)
+[01:15:58.630] [Screen        ] fullscreen ON -> 1024x768
+[01:15:58.630] [Screen        ] win=1024x768 scale=3.20 scaled=819x768 offset=(102,0)
+[01:15:58.763] [Screen        ] win=1024x768 scale=3.20 scaled=819x768 offset=(102,0)
+
+[SESSION END: 01:16:02]
+
+============================================================
+  SESSION START: 2026-06-04 01:19:04
+============================================================
+[01:19:04.291] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[01:19:04.291] [AssetMgr      ] Caricamento asset...
+[01:19:04.309] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[01:19:04.310] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[01:19:04.495] [AudioMgr      ] SFX caricati: 27, mancanti: 0
+[01:19:04.502] [SaveMgr       ] Nessun save trovato, uso default
+[01:19:04.502] [Game          ] save caricato: last=1-1 unlocked=1
+[01:19:04.502] [AudioMgr      ] play_music: theme_title (era: None)
+
+[SESSION END: 01:19:37]
+
+============================================================
+  SESSION START: 2026-06-04 01:21:19
+============================================================
+[01:21:19.583] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[01:21:19.584] [AssetMgr      ] Caricamento asset...
+[01:21:19.597] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[01:21:19.598] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[01:21:19.746] [AudioMgr      ] SFX caricati: 27, mancanti: 0
+[01:21:19.752] [SaveMgr       ] Nessun save trovato, uso default
+[01:21:19.752] [Game          ] save caricato: last=1-1 unlocked=1
+[01:21:19.752] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 1-1 ---
+[01:21:24.201] [Game          ] begin_level world=1-1 lives=3
+[01:21:24.201] [AssetMgr      ] FALLBACK ROSA: misc/flagpole non trovato
+[01:21:24.203] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-1
+[01:21:24.203] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[01:21:24.203] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[01:21:24.203] [AudioMgr      ] play_music: theme_overworld (era: None)
+[01:21:29.179] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(2.1,6.5)
+[01:21:36.845] [Game          ] pausa attivata (stato precedente: playing)
+[01:21:36.845] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[01:21:39.046] [Game          ] pausa rimossa, ripresa gioco
+[01:21:39.046] [AudioMgr      ] unpause_sfx: canali SFX ripresi
+[01:21:39.330] [Game          ] pausa attivata (stato precedente: playing)
+[01:21:39.330] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[01:21:39.985] [Game          ] pausa rimossa, ripresa gioco
+[01:21:39.985] [AudioMgr      ] unpause_sfx: canali SFX ripresi
+[01:21:41.035] [Game          ] pausa attivata (stato precedente: playing)
+[01:21:41.035] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[01:21:43.152] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 1-1 ---
+[01:21:47.379] [Game          ] begin_level world=1-1 lives=3
+[01:21:47.380] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-1
+[01:21:47.380] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[01:21:47.380] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[01:21:47.380] [AudioMgr      ] play_music: theme_overworld (era: None)
+[01:21:52.345] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(2.0,-2.0)
+[01:21:57.317] [Mario         ] state=big dir=R anim='big_walk_r' on_ground=True vel=(2.0,0.0)
+[01:22:02.264] [KoopaTroopa   ] shell rimbalzo #1 parete=DX vel=-6.0
+[01:22:02.298] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(3.5,-0.6)
+[01:22:07.262] [Mario         ] state=big dir=R anim='big_run_r' on_ground=True vel=(3.5,0.0)
+[01:22:11.695] [LevelMgr      ] flagpole tocco mario pts=5000 give_1up=True
+[01:22:11.712] [Game          ] flag_triggered → Mario bloccato (no input, no morte)
+[01:22:11.712] [Game          ] flag_triggered → stop BGM (theme_overworld) → avvia theme_win
+[01:22:11.712] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[01:22:11.712] [AudioMgr      ] play_music: theme_win (era: None)
+[01:22:12.261] [Mario         ] state=big dir=L anim='big_stand_l' on_ground=True vel=(0.0,0.0)
+[01:22:13.477] [LevelMgr      ] flagpole completed world=1-1
+[01:22:13.477] [LevelMgr      ] flagpole.completed → level completed
+[01:22:13.477] [Game          ] WARN _on_level_complete richiamato ma musica già avviata (doppio)
+
+--- BEGIN LEVEL 1-2 ---
+[01:22:21.764] [Game          ] begin_level world=1-2 lives=4
+[01:22:21.765] [Game          ] mario_reset pos=(32,176) state=big lives=4 world=1-2
+[01:22:21.765] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[01:22:21.765] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[01:22:21.765] [AudioMgr      ] play_music: theme_underground (era: None)
+[01:22:25.506] [Mario         ] state=small dir=L anim='small_jump_l' on_ground=False vel=(0.0,1.0)
+[01:22:30.497] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(3.5,7.7)
+[01:22:35.484] [Mario         ] state=small dir=R anim='small_run_r' on_ground=True vel=(3.5,0.0)
+[01:22:40.456] [Mario         ] state=small dir=R anim='small_walk_r' on_ground=True vel=(2.0,0.0)
+[01:22:43.368] [LevelMgr      ] flagpole tocco mario pts=2000 give_1up=False
+[01:22:43.385] [Game          ] flag_triggered → Mario bloccato (no input, no morte)
+[01:22:43.385] [Game          ] flag_triggered → stop BGM (theme_underground) → avvia theme_win
+[01:22:43.385] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[01:22:43.386] [AudioMgr      ] play_music: theme_win (era: None)
+[01:22:45.165] [LevelMgr      ] flagpole.completed → level completed
+[01:22:45.165] [Game          ] WARN _on_level_complete richiamato ma musica già avviata (doppio)
+
+--- BEGIN LEVEL 1-3 ---
+[01:22:49.706] [Game          ] begin_level world=1-3 lives=4
+[01:22:49.706] [Game          ] mario_reset pos=(32,176) state=small lives=4 world=1-3
+[01:22:49.707] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[01:22:49.707] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[01:22:49.707] [AudioMgr      ] play_music: theme_overworld (era: None)
+[01:22:49.971] [Mario         ] state=small dir=R anim='small_run_r' on_ground=True vel=(3.5,0.0)
+[01:22:54.949] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(3.5,-8.0)
+[01:22:59.921] [Mario         ] state=big dir=R anim='big_run_r' on_ground=True vel=(3.5,0.0)
+[01:23:00.054] [LevelMgr      ] flagpole tocco mario pts=100 give_1up=False
+[01:23:00.071] [Game          ] flag_triggered → Mario bloccato (no input, no morte)
+[01:23:00.071] [Game          ] flag_triggered → stop BGM (theme_overworld) → avvia theme_win
+[01:23:00.071] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[01:23:00.071] [AudioMgr      ] play_music: theme_win (era: None)
+[01:23:02.290] [LevelMgr      ] flagpole.completed → level completed
+[01:23:02.290] [Game          ] WARN _on_level_complete richiamato ma musica già avviata (doppio)
+
+--- BEGIN LEVEL 1-4 ---
+[01:23:06.465] [Game          ] begin_level world=1-4 lives=4
+[01:23:06.465] [Game          ] mario_reset pos=(32,176) state=big lives=4 world=1-4
+[01:23:06.465] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[01:23:06.465] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[01:23:06.466] [AudioMgr      ] play_music: theme_castle (era: None)
+[01:23:09.083] [Mario         ] state=big dir=L anim='big_jump_l' on_ground=False vel=(-2.0,10.0)
+[01:23:14.066] [Mario         ] state=fire dir=R anim='fire_walk_r' on_ground=True vel=(0.2,0.0)
+[01:23:19.042] [Mario         ] state=fire dir=R anim='fire_stand_r' on_ground=True vel=(0.0,0.0)
+[01:23:24.025] [Mario         ] state=fire dir=R anim='fire_walk_r' on_ground=True vel=(0.4,0.0)
+[01:23:24.906] [LevelMgr      ] axe touched → level complete (castle)
+[01:23:24.906] [Game          ] level_complete world=1-4 score=11800 current_music=theme_castle
+[01:23:24.907] [SaveMgr       ] Save scritto: world=1-4
+[01:23:24.907] [Game          ] save: sbloccato 2-1
+[01:23:24.907] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[01:23:24.907] [AudioMgr      ] play_music: theme_bowser_win (era: None)
+
+--- BEGIN LEVEL 2-1 ---
+[01:23:34.173] [Game          ] begin_level world=2-1 lives=4
+[01:23:34.173] [Game          ] mario_reset pos=(32,176) state=fire lives=4 world=2-1
+[01:23:34.173] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[01:23:34.173] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[01:23:34.174] [AudioMgr      ] play_music: theme_overworld (era: None)
+[01:23:38.273] [Mario         ] state=fire dir=L anim='fire_jump_l' on_ground=False vel=(-1.2,2.0)
+[01:23:43.248] [Mario         ] state=fire dir=R anim='fire_jump_r' on_ground=False vel=(2.0,8.0)
+[01:23:48.217] [Mario         ] state=fire dir=R anim='fire_run_r' on_ground=True vel=(3.5,0.0)
+[01:23:53.168] [Mario         ] state=fire dir=R anim='fire_stand_r' on_ground=True vel=(0.0,0.0)
+[01:23:58.145] [Mario         ] state=fire dir=R anim='fire_run_r' on_ground=True vel=(3.5,0.0)
+[01:24:03.137] [Mario         ] state=fire dir=R anim='fire_run_r' on_ground=True vel=(3.0,0.0)
+[01:24:08.111] [Mario         ] state=fire dir=R anim='fire_run_r' on_ground=True vel=(3.5,0.0)
+[01:24:09.329] [LevelMgr      ] flagpole tocco mario pts=100 give_1up=False
+[01:24:09.346] [Game          ] flag_triggered → Mario bloccato (no input, no morte)
+[01:24:09.346] [Game          ] flag_triggered → stop BGM (theme_overworld) → avvia theme_win
+[01:24:09.346] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[01:24:09.346] [AudioMgr      ] play_music: theme_win (era: None)
+[01:24:11.566] [LevelMgr      ] flagpole.completed → level completed
+[01:24:11.566] [Game          ] WARN _on_level_complete richiamato ma musica già avviata (doppio)
+
+--- BEGIN LEVEL 2-2 ---
+[01:24:17.217] [Game          ] begin_level world=2-2 lives=4
+[01:24:17.218] [Game          ] mario_reset pos=(32,176) state=fire lives=4 world=2-2
+[01:24:17.218] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[01:24:17.218] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[01:24:17.218] [AudioMgr      ] play_music: theme_underground (era: None)
+[01:24:18.736] [Mario         ] state=fire dir=R anim='fire_jump_r' on_ground=False vel=(1.0,-7.8)
+[01:24:23.704] [Mario         ] state=fire dir=R anim='fire_run_r' on_ground=True vel=(3.5,0.0)
+[01:24:28.667] [Mario         ] state=fire dir=R anim='fire_jump_r' on_ground=False vel=(3.5,2.4)
+[01:24:32.598] [LevelMgr      ] flagpole tocco mario pts=2000 give_1up=False
+[01:24:32.615] [Game          ] flag_triggered → Mario bloccato (no input, no morte)
+[01:24:32.615] [Game          ] flag_triggered → stop BGM (theme_underground) → avvia theme_win
+[01:24:32.615] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[01:24:32.615] [AudioMgr      ] play_music: theme_win (era: None)
+[01:24:33.628] [Mario         ] state=big dir=R anim='big_stand_r' on_ground=True vel=(0.0,0.0)
+[01:24:34.835] [LevelMgr      ] flagpole.completed → level completed
+[01:24:34.835] [Game          ] WARN _on_level_complete richiamato ma musica già avviata (doppio)
+
+--- BEGIN LEVEL 2-3 ---
+[01:24:39.312] [Game          ] begin_level world=2-3 lives=4
+[01:24:39.313] [Game          ] mario_reset pos=(32,176) state=big lives=4 world=2-3
+[01:24:39.313] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[01:24:39.313] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[01:24:39.313] [AudioMgr      ] play_music: theme_overworld (era: None)
+[01:24:43.070] [Mario         ] state=big dir=R anim='big_run_r' on_ground=True vel=(3.5,0.0)
+[01:24:48.038] [Mario         ] state=big dir=R anim='big_run_r' on_ground=True vel=(3.5,0.0)
+[01:24:53.019] [Mario         ] state=big dir=R anim='big_run_r' on_ground=True vel=(3.5,0.0)
+[01:24:54.487] [LevelMgr      ] flagpole tocco mario pts=2000 give_1up=False
+[01:24:54.503] [Game          ] flag_triggered → Mario bloccato (no input, no morte)
+[01:24:54.503] [Game          ] flag_triggered → stop BGM (theme_overworld) → avvia theme_win
+[01:24:54.503] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[01:24:54.503] [AudioMgr      ] play_music: theme_win (era: None)
+[01:24:56.723] [LevelMgr      ] flagpole.completed → level completed
+[01:24:56.723] [Game          ] WARN _on_level_complete richiamato ma musica già avviata (doppio)
+
+--- BEGIN LEVEL 2-4 ---
+[01:25:01.172] [Game          ] begin_level world=2-4 lives=4
+[01:25:01.173] [Game          ] mario_reset pos=(32,176) state=big lives=4 world=2-4
+[01:25:01.173] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[01:25:01.173] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[01:25:01.173] [AudioMgr      ] play_music: theme_castle (era: None)
+[01:25:02.427] [Mario         ] state=big dir=R anim='big_run_r' on_ground=True vel=(3.5,0.0)
+[01:25:07.387] [Mario         ] state=big dir=L anim='big_jump_l' on_ground=False vel=(-3.5,0.9)
+[01:25:12.383] [Mario         ] state=fire dir=R anim='fire_jump_r' on_ground=False vel=(3.5,5.9)
+[01:25:17.366] [Mario         ] state=fire dir=R anim='fire_run_r' on_ground=True vel=(3.5,0.0)
+[01:25:22.339] [Mario         ] state=fire dir=R anim='fire_run_r' on_ground=True vel=(3.5,0.0)
+[01:25:25.010] [LevelMgr      ] flagpole tocco mario pts=2000 give_1up=False
+[01:25:25.027] [Game          ] flag_triggered → Mario bloccato (no input, no morte)
+[01:25:25.027] [Game          ] flag_triggered → stop BGM (theme_castle) → avvia theme_win
+[01:25:25.027] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[01:25:25.028] [AudioMgr      ] play_music: theme_bowser_win (era: None)
+[01:25:27.238] [LevelMgr      ] flagpole.completed → level completed
+[01:25:27.238] [Game          ] WARN _on_level_complete richiamato ma musica già avviata (doppio)
+
+--- BEGIN LEVEL 3-1 ---
+[01:25:34.536] [Game          ] begin_level world=3-1 lives=4
+[01:25:34.537] [Game          ] mario_reset pos=(32,176) state=big lives=4 world=3-1
+[01:25:34.537] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[01:25:34.537] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[01:25:34.537] [AudioMgr      ] play_music: theme_overworld (era: None)
+[01:25:34.602] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(2.0,2.0)
+[01:25:39.575] [Mario         ] state=small dir=L anim='small_walk_l' on_ground=True vel=(-2.0,0.0)
+[01:25:46.646] [Game          ] pausa attivata (stato precedente: playing)
+[01:25:46.646] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[01:25:47.828] [AudioMgr      ] play_music: theme_title (era: None)
+
+[SESSION END: 01:25:48]
+
+============================================================
+  SESSION START: 2026-06-04 01:35:52
+============================================================
+[01:35:52.529] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[01:35:52.530] [AssetMgr      ] Caricamento asset...
+[01:35:52.541] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[01:35:52.541] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[01:35:52.643] [AudioMgr      ] SFX caricati: 27, mancanti: 0
+[01:35:52.658] [SaveMgr       ] Save caricato: world=1-4 unlocked=2 livelli
+[01:35:52.658] [Game          ] save caricato: last=1-4 unlocked=2
+[01:35:52.658] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 1-1 ---
+[01:35:56.939] [Game          ] begin_level world=1-1 lives=3
+[01:35:56.940] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-1
+[01:35:56.940] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[01:35:56.940] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[01:35:56.940] [AudioMgr      ] play_music: theme_overworld (era: None)
+[01:35:57.898] [Game          ] pausa attivata (stato precedente: playing)
+[01:35:57.898] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[01:35:58.651] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 2-1 ---
+[01:36:05.819] [Game          ] begin_level world=2-1 lives=3
+[01:36:05.819] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=2-1
+[01:36:05.819] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[01:36:05.819] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[01:36:05.819] [AudioMgr      ] play_music: theme_overworld (era: None)
+[01:36:10.791] [Mario         ] state=big dir=L anim='big_jump_l' on_ground=False vel=(-3.5,-7.4)
+[01:36:15.768] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(2.0,-7.4)
+[01:36:20.749] [Mario         ] state=small dir=R anim='small_run_r' on_ground=True vel=(3.0,0.0)
+[01:36:25.745] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(1.8,2.0)
+[01:36:30.725] [Mario         ] state=small dir=R anim='small_run_r' on_ground=True vel=(3.5,0.0)
+[01:36:31.224] [LevelMgr      ] flagpole tocco mario pts=2000 give_1up=False
+[01:36:31.241] [Game          ] flag_triggered → Mario bloccato (no input, no morte)
+[01:36:31.241] [Game          ] flag_triggered → stop BGM (theme_overworld) → avvia theme_win
+[01:36:31.241] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[01:36:31.241] [AudioMgr      ] play_music: theme_win (era: None)
+[01:36:33.477] [LevelMgr      ] flagpole completed world=2-1
+[01:36:33.477] [LevelMgr      ] flagpole.completed → level completed
+[01:36:33.478] [SaveMgr       ] Save scritto: world=2-1
+[01:36:33.478] [Game          ] level_complete world=2-1 score=3600
+[01:36:33.478] [Game          ] save: sbloccato 2-2
+[01:36:39.979] [AudioMgr      ] play_music: theme_title (era: None)
+
+[SESSION END: 01:36:40]
+
+============================================================
+  SESSION START: 2026-06-04 01:38:20
+============================================================
+[01:38:20.208] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[01:38:20.209] [AssetMgr      ] Caricamento asset...
+[01:38:20.219] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[01:38:20.219] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[01:38:20.320] [AudioMgr      ] SFX caricati: 27, mancanti: 0
+[01:38:20.328] [SaveMgr       ] Save caricato: world=2-1 unlocked=3 livelli
+[01:38:20.328] [Game          ] save caricato: last=2-1 unlocked=3
+[01:38:20.328] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 1-1 ---
+[01:38:25.839] [Game          ] begin_level world=1-1 lives=3
+[01:38:25.840] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-1
+[01:38:25.840] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[01:38:25.840] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[01:38:25.840] [AudioMgr      ] play_music: theme_overworld (era: None)
+[01:38:30.193] [Game          ] pausa attivata (stato precedente: playing)
+[01:38:30.193] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[01:38:32.122] [AudioMgr      ] play_music: theme_title (era: None)
+
+[SESSION END: 01:38:33]
+
+============================================================
+  SESSION START: 2026-06-04 01:38:49
+============================================================
+[01:38:49.595] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[01:38:49.595] [AssetMgr      ] Caricamento asset...
+[01:38:49.606] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[01:38:49.606] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[01:38:49.706] [AudioMgr      ] SFX caricati: 27, mancanti: 0
+[01:38:49.711] [SaveMgr       ] Save caricato: world=2-1 unlocked=3 livelli
+[01:38:49.711] [Game          ] save caricato: last=2-1 unlocked=3
+[01:38:49.711] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 1-1 ---
+[01:38:54.245] [Game          ] begin_level world=1-1 lives=3
+[01:38:54.246] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-1
+[01:38:54.246] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[01:38:54.246] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[01:38:54.246] [AudioMgr      ] play_music: theme_overworld (era: None)
+[01:38:59.180] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(0.6,-4.4)
+[01:39:04.133] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(3.5,0.9)
+[01:39:15.054] [Game          ] pausa attivata (stato precedente: playing)
+[01:39:15.054] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[01:39:16.185] [AudioMgr      ] play_music: theme_title (era: None)
+
+[SESSION END: 01:39:17]
+
+============================================================
+  SESSION START: 2026-06-04 16:08:43
+============================================================
+[16:08:43.265] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[16:08:43.266] [AssetMgr      ] Caricamento asset...
+[16:08:43.359] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[16:08:43.362] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[16:08:44.576] [AudioMgr      ] SFX caricati: 27, mancanti: 0
+[16:08:44.663] [SaveMgr       ] Save caricato: world=2-1 unlocked=3 livelli
+[16:08:44.663] [Game          ] save caricato: last=2-1 unlocked=3
+[16:08:44.664] [AudioMgr      ] play_music: theme_title (era: None)
+
+[SESSION END: 16:09:00]
+
+============================================================
+  SESSION START: 2026-06-04 22:06:05
+============================================================
+[22:06:05.725] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[22:06:05.729] [AssetMgr      ] Caricamento asset...
+[22:06:05.787] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[22:06:05.787] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[22:06:06.273] [AudioMgr      ] SFX caricati: 23, mancanti: 0
+[22:06:06.304] [SaveMgr       ] Save caricato: world=2-1 unlocked=3 livelli
+[22:06:06.304] [Game          ] save caricato: last=2-1 unlocked=3
+[22:06:06.304] [AudioMgr      ] play_music: theme_title (era: None)
+[22:06:12.837] [Screen        ] fullscreen ON -> 1024x768
+[22:06:12.838] [Screen        ] win=1024x768 scale=3.20 scaled=819x768 offset=(102,0)
+[22:06:13.059] [Screen        ] win=1024x768 scale=3.20 scaled=819x768 offset=(102,0)
+[22:06:15.398] [Screen        ] fullscreen ON -> 1024x768
+[22:06:15.398] [Screen        ] win=1024x768 scale=3.20 scaled=819x768 offset=(102,0)
+[22:06:15.730] [Screen        ] win=1024x768 scale=3.20 scaled=819x768 offset=(102,0)
+
+[SESSION END: 22:06:47]
+
+============================================================
+  SESSION START: 2026-06-04 22:06:54
+============================================================
+[22:06:54.825] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[22:06:54.826] [AssetMgr      ] Caricamento asset...
+[22:06:54.849] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[22:06:54.850] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[22:06:55.001] [AudioMgr      ] SFX caricati: 23, mancanti: 0
+[22:06:55.008] [SaveMgr       ] Save caricato: world=2-1 unlocked=3 livelli
+[22:06:55.008] [Game          ] save caricato: last=2-1 unlocked=3
+[22:06:55.008] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 1-1 ---
+[22:07:02.343] [Game          ] begin_level world=1-1 lives=3
+[22:07:02.351] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-1
+[22:07:02.351] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[22:07:02.351] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[22:07:02.353] [AudioMgr      ] play_music: theme_overworld (era: None)
+[22:07:07.287] [Mario         ] state=small dir=L anim='small_walk_l' on_ground=True vel=(-2.0,0.0)
+[22:07:12.210] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(3.5,-1.6)
+[22:07:17.168] [Mario         ] state=small dir=R anim='small_run_r' on_ground=True vel=(3.5,0.0)
+[22:07:21.820] [LevelMgr      ] flagpole tocco mario pts=5000 give_1up=True
+[22:07:21.836] [Game          ] flag_triggered
+[22:07:21.836] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[22:07:21.837] [AudioMgr      ] play_music: theme_win (era: None)
+[22:07:22.115] [Mario         ] state=small dir=L anim='small_jump_l' on_ground=False vel=(0.0,10.0)
+[22:07:23.588] [LevelMgr      ] flagpole completed world=1-1
+[22:07:23.588] [LevelMgr      ] flagpole.completed → level completed
+[22:07:23.589] [SaveMgr       ] Save scritto: world=1-1
+[22:07:23.589] [Game          ] level_complete world=1-1 score=5500
+[22:07:23.589] [Game          ] save: sbloccato 1-2
+
+--- BEGIN LEVEL 1-2 ---
+[22:07:31.664] [Game          ] begin_level world=1-2 lives=4
+[22:07:31.667] [Game          ] mario_reset pos=(32,176) state=small lives=4 world=1-2
+[22:07:31.667] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[22:07:31.667] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[22:07:31.672] [AudioMgr      ] play_music: theme_underground (era: None)
+
+--- BEGIN LEVEL 1-2 ---
+[22:07:38.449] [Game          ] begin_level world=1-2 lives=3
+[22:07:38.450] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-2
+[22:07:38.450] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[22:07:38.450] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[22:07:38.452] [AudioMgr      ] play_music: theme_underground (era: None)
+[22:07:40.487] [Mario         ] state=small dir=L anim='small_stand_l' on_ground=True vel=(0.0,0.0)
+
+--- BEGIN LEVEL 1-2 ---
+[22:07:50.553] [Game          ] begin_level world=1-2 lives=2
+[22:07:50.554] [Game          ] mario_reset pos=(32,176) state=small lives=2 world=1-2
+[22:07:50.554] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[22:07:50.554] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[22:07:50.554] [AudioMgr      ] play_music: theme_underground (era: None)
+[22:07:50.653] [Mario         ] state=small dir=R anim='small_stand_r' on_ground=True vel=(0.0,0.0)
+
+--- BEGIN LEVEL 1-2 ---
+[22:07:57.377] [Game          ] begin_level world=1-2 lives=1
+[22:07:57.379] [Game          ] mario_reset pos=(32,176) state=small lives=1 world=1-2
+[22:07:57.379] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[22:07:57.379] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[22:07:57.379] [AudioMgr      ] play_music: theme_underground (era: None)
+[22:08:01.074] [AudioMgr      ] play_music: theme_gameover (era: None)
+[22:08:02.520] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 1-1 ---
+[22:08:07.078] [Game          ] begin_level world=1-1 lives=3
+[22:08:07.080] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-1
+[22:08:07.080] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[22:08:07.080] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[22:08:07.080] [AudioMgr      ] play_music: theme_overworld (era: None)
+
+============================================================
+  SESSION START: 2026-06-04 22:10:33
+============================================================
+[22:10:33.581] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[22:10:33.582] [AssetMgr      ] Caricamento asset...
+[22:10:33.615] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[22:10:33.616] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[22:10:33.768] [AudioMgr      ] SFX caricati: 23, mancanti: 0
+[22:10:33.779] [SaveMgr       ] Save caricato: world=1-1 unlocked=4 livelli
+[22:10:33.779] [Game          ] save caricato: last=1-1 unlocked=4
+[22:10:33.779] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 1-1 ---
+[22:10:41.109] [Game          ] begin_level world=1-1 lives=3
+[22:10:41.112] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-1
+[22:10:41.112] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[22:10:41.112] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[22:10:41.112] [AudioMgr      ] play_music: theme_overworld (era: None)
+[22:10:46.060] [Mario         ] state=big dir=R anim='big_run_r' on_ground=True vel=(3.5,0.0)
+[22:10:47.838] [KoopaTroopa   ] shell rimbalzo #1 parete=SX vel=6.0
+[22:10:49.309] [KoopaTroopa   ] shell rimbalzo #2 parete=DX vel=-6.0
+[22:10:51.034] [Mario         ] state=big dir=L anim='big_jump_l' on_ground=False vel=(-0.9,6.4)
+[22:10:55.983] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(1.3,10.0)
+[22:11:00.928] [Mario         ] state=small dir=L anim='small_jump_l' on_ground=False vel=(0.0,-4.6)
+[22:11:05.901] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(2.0,4.0)
+[22:11:10.863] [Mario         ] state=small dir=R anim='small_run_r' on_ground=True vel=(3.5,0.0)
+[22:11:13.690] [LevelMgr      ] flagpole tocco mario pts=5000 give_1up=True
+[22:11:13.705] [Game          ] flag_triggered
+[22:11:13.705] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[22:11:13.705] [AudioMgr      ] play_music: theme_win (era: None)
+[22:11:15.472] [LevelMgr      ] flagpole completed world=1-1
+[22:11:15.472] [LevelMgr      ] flagpole.completed → level completed
+[22:11:15.473] [SaveMgr       ] Save scritto: world=1-1
+[22:11:15.473] [Game          ] level_complete world=1-1 score=6900
+[22:11:15.473] [Game          ] save: sbloccato 1-2
+
+--- BEGIN LEVEL 1-2 ---
+[22:11:31.605] [Game          ] begin_level world=1-2 lives=4
+[22:11:31.607] [Game          ] mario_reset pos=(32,176) state=small lives=4 world=1-2
+[22:11:31.607] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[22:11:31.607] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[22:11:31.607] [AudioMgr      ] play_music: theme_underground (era: None)
+[22:11:31.933] [Mario         ] state=small dir=R anim='small_stand_r' on_ground=True vel=(0.0,0.0)
+[22:11:36.871] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(3.5,-7.4)
+[22:11:41.826] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(2.0,-6.8)
+[22:11:46.775] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(1.1,-4.6)
+[22:11:51.708] [LevelMgr      ] flagpole tocco mario pts=5000 give_1up=False
+[22:11:51.723] [Game          ] flag_triggered
+[22:11:51.723] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(0.0,-4.1)
+[22:11:51.723] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[22:11:51.724] [AudioMgr      ] play_music: theme_win (era: None)
+[22:11:53.491] [LevelMgr      ] flagpole.completed → level completed
+[22:11:53.492] [SaveMgr       ] Save scritto: world=1-2
+[22:11:53.492] [Game          ] level_complete world=1-2 score=12300
+[22:11:53.492] [Game          ] save: sbloccato 1-3
+
+--- BEGIN LEVEL 1-3 ---
+[22:12:01.643] [Game          ] begin_level world=1-3 lives=4
+[22:12:01.644] [Game          ] mario_reset pos=(32,176) state=small lives=4 world=1-3
+[22:12:01.644] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[22:12:01.644] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[22:12:01.644] [AudioMgr      ] play_music: theme_overworld (era: None)
+[22:12:04.839] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(2.0,0.4)
+[22:12:09.793] [Mario         ] state=big dir=R anim='big_duck_r' on_ground=True vel=(2.0,0.0)
+[22:12:14.741] [Mario         ] state=big dir=R anim='big_duck_r' on_ground=True vel=(0.6,0.0)
+[22:12:19.714] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(3.5,0.5)
+[22:12:24.657] [Mario         ] state=big dir=R anim='big_stand_r' on_ground=True vel=(0.1,0.0)
+[22:12:26.299] [LevelMgr      ] flagpole tocco mario pts=2000 give_1up=False
+[22:12:26.315] [Game          ] flag_triggered
+[22:12:26.315] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[22:12:26.315] [AudioMgr      ] play_music: theme_win (era: None)
+[22:12:28.529] [LevelMgr      ] flagpole.completed → level completed
+[22:12:28.530] [SaveMgr       ] Save scritto: world=1-3
+[22:12:28.530] [Game          ] level_complete world=1-3 score=15300
+[22:12:28.530] [Game          ] save: sbloccato 1-4
+
+--- BEGIN LEVEL 1-4 ---
+[22:12:36.975] [Game          ] begin_level world=1-4 lives=4
+[22:12:36.975] [Game          ] mario_reset pos=(32,176) state=big lives=4 world=1-4
+[22:12:36.975] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[22:12:36.975] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[22:12:36.977] [AudioMgr      ] play_music: theme_castle (era: None)
+[22:12:38.040] [Mario         ] state=big dir=L anim='big_jump_l' on_ground=False vel=(-2.0,7.9)
+[22:12:42.994] [Mario         ] state=fire dir=R anim='fire_walk_r' on_ground=True vel=(2.0,0.0)
+[22:12:47.948] [Mario         ] state=fire dir=R anim='fire_jump_r' on_ground=False vel=(1.5,-5.6)
+[22:12:52.908] [Mario         ] state=fire dir=L anim='fire_walk_l' on_ground=True vel=(-2.0,0.0)
+[22:12:57.865] [Mario         ] state=fire dir=R anim='fire_jump_r' on_ground=False vel=(2.0,-8.2)
+[22:13:02.825] [Mario         ] state=fire dir=R anim='fire_stand_r' on_ground=True vel=(0.0,0.0)
+[22:13:07.781] [Mario         ] state=fire dir=R anim='fire_walk_r' on_ground=True vel=(0.2,0.0)
+[22:13:12.527] [LevelMgr      ] axe touched → level complete (castle)
+[22:13:12.528] [SaveMgr       ] Save scritto: world=1-4
+[22:13:12.528] [Game          ] level_complete world=1-4 score=57400
+[22:13:12.528] [Game          ] save: sbloccato 2-1
+[22:13:12.528] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[22:13:12.533] [AudioMgr      ] play_music: theme_bowser_win (era: None)
+
+--- BEGIN LEVEL 2-1 ---
+[22:13:21.286] [Game          ] begin_level world=2-1 lives=4
+[22:13:21.288] [Game          ] mario_reset pos=(32,176) state=fire lives=4 world=2-1
+[22:13:21.288] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[22:13:21.288] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[22:13:21.289] [AudioMgr      ] play_music: theme_overworld (era: None)
+[22:13:21.465] [Mario         ] state=fire dir=L anim='fire_stand_l' on_ground=True vel=(0.0,0.0)
+[22:13:26.421] [Mario         ] state=fire dir=L anim='fire_stand_l' on_ground=True vel=(0.0,0.0)
+[22:13:28.048] [Game          ] pausa attivata (stato precedente: playing)
+[22:13:28.048] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[22:13:33.603] [Game          ] pausa rimossa, ripresa gioco
+[22:13:33.603] [AudioMgr      ] unpause_sfx: canali SFX ripresi
+[22:13:36.947] [Mario         ] state=fire dir=L anim='fire_walk_l' on_ground=True vel=(-2.0,0.0)
+[22:13:41.910] [Mario         ] state=fire dir=R anim='fire_jump_r' on_ground=False vel=(1.4,-1.1)
+[22:13:46.861] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(1.0,0.5)
+[22:13:51.830] [Mario         ] state=big dir=R anim='big_run_r' on_ground=True vel=(3.5,0.0)
+[22:13:55.938] [LevelMgr      ] flagpole tocco mario pts=800 give_1up=False
+[22:13:55.954] [Game          ] flag_triggered
+[22:13:55.954] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[22:13:55.954] [AudioMgr      ] play_music: theme_win (era: None)
+[22:13:56.782] [Mario         ] state=big dir=R anim='big_stand_r' on_ground=True vel=(0.0,0.0)
+[22:13:58.172] [LevelMgr      ] flagpole.completed → level completed
+[22:13:58.173] [SaveMgr       ] Save scritto: world=2-1
+[22:13:58.173] [Game          ] level_complete world=2-1 score=58700
+[22:13:58.173] [Game          ] save: sbloccato 2-2
+
+[SESSION END: 00:48:27]
+
+============================================================
+  SESSION START: 2026-06-05 00:48:31
+============================================================
+[00:48:31.909] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[00:48:31.910] [AssetMgr      ] Caricamento asset...
+[00:48:31.930] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[00:48:31.931] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[00:48:32.068] [AudioMgr      ] SFX caricati: 23, mancanti: 0
+[00:48:32.082] [SaveMgr       ] Save caricato: world=2-1 unlocked=6 livelli
+[00:48:32.082] [Game          ] save caricato: last=2-1 unlocked=6
+[00:48:32.083] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 1-1 ---
+[00:48:41.336] [Game          ] begin_level world=1-1 lives=3
+[00:48:41.337] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-1
+[00:48:41.337] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[00:48:41.337] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[00:48:41.337] [AudioMgr      ] play_music: theme_overworld (era: None)
+[00:48:44.419] [Game          ] pausa attivata (stato precedente: playing)
+[00:48:44.419] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[00:48:46.265] [Game          ] pausa rimossa, ripresa gioco
+[00:48:46.265] [AudioMgr      ] unpause_sfx: canali SFX ripresi
+[00:48:48.173] [Mario         ] state=small dir=L anim='small_jump_l' on_ground=False vel=(0.0,-8.8)
+[00:48:53.171] [Mario         ] state=big dir=L anim='big_jump_l' on_ground=False vel=(-1.0,10.0)
+[00:48:58.146] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(3.5,6.9)
+[00:49:03.140] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(3.5,-3.6)
+[00:49:08.143] [Mario         ] state=small dir=L anim='small_jump_l' on_ground=False vel=(-0.2,8.9)
+
+--- BEGIN LEVEL 1-1 ---
+[00:49:13.901] [Game          ] begin_level world=1-1 lives=2
+[00:49:13.901] [Game          ] mario_reset pos=(32,176) state=small lives=2 world=1-1
+[00:49:13.901] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[00:49:13.901] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[00:49:13.902] [AudioMgr      ] play_music: theme_overworld (era: None)
+
+--- BEGIN LEVEL 1-1 ---
+[00:49:22.153] [Game          ] begin_level world=1-1 lives=1
+[00:49:22.154] [Game          ] mario_reset pos=(32,176) state=small lives=1 world=1-1
+[00:49:22.154] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[00:49:22.154] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[00:49:22.154] [AudioMgr      ] play_music: theme_overworld (era: None)
+[00:49:22.741] [Mario         ] state=small dir=R anim='small_run_r' on_ground=True vel=(3.5,0.0)
+[00:49:27.712] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(3.5,-6.1)
+[00:49:29.595] [KoopaTroopa   ] shell rimbalzo #1 parete=DX vel=-6.0
+[00:49:32.700] [Mario         ] state=small dir=R anim='small_walk_r' on_ground=True vel=(1.8,0.0)
+[00:49:37.661] [Mario         ] state=small dir=L anim='small_jump_l' on_ground=False vel=(-0.5,2.4)
+[00:49:42.630] [Mario         ] state=small dir=R anim='small_run_r' on_ground=True vel=(3.5,0.0)
+[00:49:47.614] [Mario         ] state=small dir=R anim='small_stand_r' on_ground=True vel=(0.0,0.0)
+[00:49:49.163] [LevelMgr      ] flagpole tocco mario pts=5000 give_1up=True
+[00:49:49.180] [Game          ] flag_triggered
+[00:49:49.180] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[00:49:49.180] [AudioMgr      ] play_music: theme_win (era: None)
+[00:49:50.962] [LevelMgr      ] flagpole completed world=1-1
+[00:49:50.962] [LevelMgr      ] flagpole.completed → level completed
+[00:49:50.963] [SaveMgr       ] Save scritto: world=1-1
+[00:49:50.963] [Game          ] level_complete world=1-1 score=6400
+[00:49:50.963] [Game          ] save: sbloccato 1-2
+
+--- BEGIN LEVEL 1-2 ---
+[00:49:59.352] [Game          ] begin_level world=1-2 lives=2
+[00:49:59.353] [Game          ] mario_reset pos=(32,176) state=small lives=2 world=1-2
+[00:49:59.353] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[00:49:59.353] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[00:49:59.353] [AudioMgr      ] play_music: theme_underground (era: None)
+[00:50:00.995] [Mario         ] state=small dir=L anim='small_stand_l' on_ground=True vel=(0.0,0.0)
+[00:50:05.991] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(-0.2,4.0)
+[00:50:11.006] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(0.3,8.4)
+[00:50:16.005] [Mario         ] state=small dir=R anim='small_walk_r' on_ground=True vel=(2.0,0.0)
+
+--- BEGIN LEVEL 1-2 ---
+[00:50:22.075] [Game          ] begin_level world=1-2 lives=1
+[00:50:22.076] [Game          ] mario_reset pos=(32,176) state=small lives=1 world=1-2
+[00:50:22.076] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[00:50:22.076] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[00:50:22.076] [AudioMgr      ] play_music: theme_underground (era: None)
+[00:50:23.578] [Game          ] pausa attivata (stato precedente: playing)
+[00:50:23.578] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[00:50:24.260] [AudioMgr      ] play_music: theme_title (era: None)
+
+[SESSION END: 00:50:25]
+
+============================================================
+  SESSION START: 2026-06-05 00:53:13
+============================================================
+[00:53:13.753] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[00:53:13.753] [AssetMgr      ] Caricamento asset...
+[00:53:13.769] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[00:53:13.770] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[00:53:13.893] [AudioMgr      ] SFX caricati: 23, mancanti: 0
+[00:53:13.902] [SaveMgr       ] Save caricato: world=1-1 unlocked=6 livelli
+[00:53:13.904] [Game          ] save caricato: last=1-1 unlocked=6
+[00:53:13.904] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 1-1 ---
+[00:53:18.170] [Game          ] begin_level world=1-1 lives=3
+[00:53:18.171] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-1
+[00:53:18.171] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[00:53:18.171] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[00:53:18.171] [AudioMgr      ] play_music: theme_overworld (era: None)
+[00:53:23.130] [Mario         ] state=big dir=R anim='big_run_r' on_ground=True vel=(2.5,0.0)
+[00:53:28.109] [Mario         ] state=big dir=L anim='big_walk_l' on_ground=True vel=(-2.0,0.0)
+[00:53:30.657] [Game          ] pausa attivata (stato precedente: playing)
+[00:53:30.657] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[00:53:32.583] [AudioMgr      ] play_music: theme_title (era: None)
+
+[SESSION END: 00:53:33]
+
+============================================================
+  SESSION START: 2026-06-05 14:13:17
+============================================================
+[14:13:17.204] [Screen        ] win=768x720 scale=3.00 scaled=768x720 offset=(0,0)
+[14:13:17.205] [AssetMgr      ] Caricamento asset...
+[14:13:17.231] [AssetMgr      ] Sprite individuali caricati da nuova struttura.
+[14:13:17.232] [AssetMgr      ] Pronto. Gruppi caricati: ['mario_small', 'mario_big', 'mario_fire', 'goomba', 'koopa_green', 'koopa_red', 'piranha', 'blocks', 'items', 'misc']
+[14:13:17.478] [AudioMgr      ] SFX caricati: 23, mancanti: 0
+[14:13:17.500] [SaveMgr       ] Save caricato: world=1-1 unlocked=6 livelli
+[14:13:17.500] [Game          ] save caricato: last=1-1 unlocked=6
+[14:13:17.500] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 1-4 ---
+[14:13:26.526] [Game          ] begin_level world=1-4 lives=3
+[14:13:26.526] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=1-4
+[14:13:26.526] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[14:13:26.526] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[14:13:26.527] [AudioMgr      ] play_music: theme_castle (era: None)
+[14:13:31.446] [Mario         ] state=small dir=R anim='small_jump_r' on_ground=False vel=(1.5,-7.1)
+[14:13:36.371] [Mario         ] state=fire dir=R anim='fire_walk_r' on_ground=True vel=(2.0,0.0)
+[14:13:41.299] [Mario         ] state=fire dir=R anim='fire_stand_r' on_ground=True vel=(0.0,0.0)
+[14:13:46.243] [Mario         ] state=fire dir=R anim='fire_walk_r' on_ground=True vel=(1.7,0.0)
+[14:13:51.174] [Mario         ] state=fire dir=R anim='fire_stand_r' on_ground=True vel=(0.0,0.0)
+[14:13:56.104] [Mario         ] state=fire dir=R anim='fire_stand_r' on_ground=True vel=(0.0,0.0)
+[14:14:01.057] [Mario         ] state=fire dir=R anim='fire_walk_r' on_ground=True vel=(1.2,0.0)
+[14:14:01.391] [LevelMgr      ] axe touched → level complete (castle)
+[14:14:01.391] [SaveMgr       ] Save scritto: world=1-4
+[14:14:01.391] [Game          ] level_complete world=1-4 score=26800
+[14:14:01.391] [Game          ] save: sbloccato 2-1
+[14:14:01.391] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[14:14:01.392] [AudioMgr      ] play_music: theme_bowser_win (era: None)
+
+--- BEGIN LEVEL 2-1 ---
+[14:14:09.098] [Game          ] begin_level world=2-1 lives=3
+[14:14:09.105] [Game          ] mario_reset pos=(32,176) state=fire lives=3 world=2-1
+[14:14:09.105] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[14:14:09.105] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[14:14:09.106] [AudioMgr      ] play_music: theme_overworld (era: None)
+[14:14:13.692] [Mario         ] state=fire dir=R anim='fire_jump_r' on_ground=False vel=(3.5,2.9)
+[14:14:18.629] [Mario         ] state=big dir=R anim='big_run_r' on_ground=True vel=(3.5,0.0)
+[14:14:23.563] [Mario         ] state=big dir=R anim='big_jump_r' on_ground=False vel=(3.5,5.4)
+[14:14:28.485] [Mario         ] state=big dir=R anim='big_stand_r' on_ground=True vel=(0.0,0.0)
+[14:14:33.422] [Mario         ] state=small dir=L anim='small_jump_l' on_ground=False vel=(-1.5,0.0)
+[14:14:38.349] [Mario         ] state=small dir=R anim='small_walk_r' on_ground=True vel=(2.0,0.0)
+[14:14:43.285] [Mario         ] state=small dir=R anim='small_stand_r' on_ground=True vel=(0.0,0.0)
+
+--- BEGIN LEVEL 2-1 ---
+[14:14:51.511] [Game          ] begin_level world=2-1 lives=2
+[14:14:51.512] [Game          ] mario_reset pos=(32,176) state=small lives=2 world=2-1
+[14:14:51.512] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[14:14:51.512] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[14:14:51.512] [AudioMgr      ] play_music: theme_overworld (era: None)
+[14:14:53.713] [Mario         ] state=small dir=R anim='small_stand_r' on_ground=True vel=(0.0,0.0)
+[14:14:55.208] [Game          ] pausa attivata (stato precedente: playing)
+[14:14:55.208] [AudioMgr      ] pause_sfx: tutti i canali SFX in pausa
+[14:14:56.500] [AudioMgr      ] play_music: theme_title (era: None)
+
+--- BEGIN LEVEL 2-2 ---
+[14:15:02.417] [Game          ] begin_level world=2-2 lives=3
+[14:15:02.417] [Game          ] mario_reset pos=(32,176) state=small lives=3 world=2-2
+[14:15:02.417] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[14:15:02.417] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[14:15:02.421] [AudioMgr      ] play_music: theme_underground (era: None)
+
+--- BEGIN LEVEL 2-2 ---
+[14:15:07.254] [Game          ] begin_level world=2-2 lives=2
+[14:15:07.254] [Game          ] mario_reset pos=(32,176) state=small lives=2 world=2-2
+[14:15:07.254] [AudioMgr      ] stop_all_sfx: tutti i canali SFX fermati
+[14:15:07.254] [Game          ] stop_all_sfx al begin_level (pulizia SFX residui)
+[14:15:07.254] [AudioMgr      ] play_music: theme_underground (era: None)
+
+[SESSION END: 14:15:07]

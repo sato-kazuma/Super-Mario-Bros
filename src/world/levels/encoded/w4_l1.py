@@ -1,0 +1,19 @@
+# Auto-generato da LevelPipeline (SpriteMatcher NES) - non modificare.
+# Sorgente: assets/levels/mario-4-1.gif
+TILE_ROWS = [
+    '                                                                                                                                                                                                                                              ',
+    '                                                                                                                                                                                                                                            F ',
+    '                                                                                                                                                                                                                                              ',
+    '  BB                             P                                                                                                                                                                                                            ',
+    ' BBB                                                                                        B                                                                                                                                                 ',
+    'BB BB                    B                                      B B                                                                                 BBBB                                                               BB                     ',
+    'BB BB                                                                                                                                                                                                                 BBB                     ',
+    'BBBBB                                                                                                                                                                                                                BBBB                     ',
+    'B B BBB                  B                                                                                                                          B                                                               BBBBB   B                 ',
+    'B B BBB                  B                                      B B                       BBBB                                                    BBBBBBBB                                                         BBBBBB              BB     ',
+    'BBBBBBB                                                                                                B            PP              PP                                                       B                    BBBBBBB             BBB     ',
+    ' B B BB              PP                           P                                               P    B            PP              PP            P                                          B    P              BBBBBBBB            BB BB    ',
+    ' B B BB          P   PP                          PPP             P                               PPP   B         P  PP              PP           PPP             P PP                        B   PPP            BBBBBBBBB        B   BB BB    ',
+    'GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG  GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG    GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG  GGGGGGGGGGGGGGGGGGGGGGG   GGG  GGGGGGGG  GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG',
+    'GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG  GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG    GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG  GGGGGGGGGGGGGGGGGGGGGGG   GGG  GGGGGGGG  GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG',
+]
