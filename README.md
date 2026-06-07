@@ -6,11 +6,6 @@ Remake in Python/Pygame del classico Super Mario Bros per NES.
 
 ```bash
 python main.py
-```
-
-> Non eseguire i moduli direttamente (es. `python src/entities/mario.py`).
-> I file usano import relativi e devono essere importati come package tramite `main.py`.
-
 ---
 
 ## Struttura del progetto
@@ -83,7 +78,6 @@ SuperMario/
 | Shift | Corri |
 | X | Spara (solo Fire Mario, max 2 sfere attive) |
 | ESC | Pausa |
-| F11 | Fullscreen / Finestra |
 | M | Muto audio |
 | F5 | Reset globale → Menu |
 
@@ -244,14 +238,14 @@ Poi aggiungere `WORLD_X_Y` in `get_level()` in fondo allo stesso file.
 **Caratteri tilemap:**
 
 | Char | Tile |
-|------|------|
-| `G` | Terreno solido |
-| `B` | Mattone (rompibile da Big/Fire Mario) |
-| `?` | Blocco ? con contenuto |
-| `P` | Tubo (altezza automatica) |
-| `F` | Flagpole (posizionare a riga 2) |
-| `C` | Mattone castello |
-| ` ` | Vuoto / cielo |
+|------|---------------------------------------|
+| `G`  | Terreno solido                        |
+| `B`  | Mattone (rompibile da Big/Fire Mario) |
+| `?`  | Blocco ? con contenuto                |
+| `P`  | Tubo (altezza automatica)             |
+| `F`  | Flagpole (posizionare a riga 2)       |
+| `C`  | Mattone castello                      |
+| ` `  | Vuoto / cielo                         |
 
 ### Convertire una GIF NES in tilemap
 
@@ -267,17 +261,17 @@ Il tool campiona 5 punti per tile e classifica il colore confrontandolo con la p
 
 **Classificazione colori NES usata dal tool:**
 
-| Colore RGB | Tile |
-|------------|------|
-| `(92, 148, 252)` | Cielo → spazio vuoto |
+| Colore RGB        |              Tile            |
+|-------------------|------------------------------|
+| `(92, 148, 252)`  | Cielo → spazio vuoto         |
 | `(252, 252, 252)` | Nuvola bianca → spazio vuoto |
-| `(252, 188, 176)` | Terreno/mattone base |
-| `(200, 76, 12)` | Mattone scuro |
-| `(252, 152, 56)` | Mattone chiaro / dettaglio ? |
-| `(128, 208, 16)` | Tubo verde chiaro |
-| `(0, 168, 0)` | Tubo verde scuro |
-| `(188, 188, 188)` | Castello grigio chiaro |
-| `(104, 104, 104)` | Castello grigio scuro |
+| `(252, 188, 176)` | Terreno/mattone base         |
+| `(200, 76, 12)`   | Mattone scuro                |
+| `(252, 152, 56)`  | Mattone chiaro / dettaglio ? |
+| `(128, 208, 16)`  | Tubo verde chiaro            |
+| `(0, 168, 0)`     | Tubo verde scuro             |
+| `(188, 188, 188)` | Castello grigio chiaro       |
+| `(104, 104, 104)` | Castello grigio scuro        |
 
 ---
 
